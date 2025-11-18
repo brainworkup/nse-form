@@ -11,7 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "@netlify/functions": "^4.1.12",
+    "@netlify/functions": "^5.1.0",
     "@quarto/netlify-plugin-quarto": "^0.0.5"
   }
 }
